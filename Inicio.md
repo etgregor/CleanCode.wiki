@@ -6,7 +6,7 @@ La mayor parte de los ejemplos están basados en el libro:
 
 Los proyectos están elaborados con [Visual Studio 2013](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx).
 
-Para compilar el proyecto que está dentro de la carpeta "**DemoCleanCodeOk**" deben instalar [StyleCop](https://stylecop.codeplex.com/)  (Es una herramienta para estandarizar el código, Gratuita).
+Para compilar el proyecto que está dentro de la carpeta "**DemoCleanCodeOk**" deben instalar [StyleCop](https://stylecop.codeplex.com/).
 
 En la reunión hablamos de 2 herramientas para el estandarizar su código:
 
