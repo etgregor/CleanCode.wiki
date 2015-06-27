@@ -2,7 +2,7 @@ El código de este proyecto es un ejemplo de cómo construir Código Limpio en .
 
 La mayor parte de los ejemplos están basados en el libro:
 
-Clean Code: A Handbook of Agile Software Craftsmanship de Robert C. Martin
+**Clean Code**: _A Handbook of Agile Software Craftsmanship de Robert C. Martin_
 
 Los proyectos están elaborados con [Visual Studio 2013](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx).
 
